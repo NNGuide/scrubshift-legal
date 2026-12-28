@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — ScrubShift: Medical Shift Log</title>
+    <meta
+      name="description"
+      content="Privacy Policy for ScrubShift: Medical Shift Log (com.scrubshift.app)."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="site-header">
+        <a class="brand" href="index.html">ScrubShift: Medical Shift Log</a>
+        <nav class="nav" aria-label="Legal navigation">
+          <a href="index.html">Support</a>
+          <a href="privacy-policy.html" aria-current="page">Privacy Policy</a>
+          <a href="terms.html">Terms of Use</a>
+        </nav>
+      </header>
+
+      <main class="card">
+        <h1>Privacy Policy</h1>
+        <p class="meta">
+          App: <strong>ScrubShift: Medical Shift Log</strong> (<code>com.scrubshift.app</code>) ·
+          Last Updated: <strong>December 27, 2026</strong>
+        </p>
+
+        <div class="callout">
+          <p>
+            <strong>Summary:</strong> ScrubShift works offline-first. Your shift logs,
+            overtime hours, notes, salary, quota, and bonus settings stay on your device by
+            default. We do not require an account, display name, or job title/role. The free
+            version shows light ads via Google AdMob; upgrading to the one-time
+            <strong>$2.99 Lifetime Pro</strong> unlock removes all ads permanently.
+          </p>
+        </div>
+
+        <h2>1. Information Stored Locally on Your Device</h2>
+        <p>
+          All core app data you enter is stored locally on your device using standard local
+          storage (such as AsyncStorage / device storage) and a local shadow backup copy to
+          prevent accidental data loss:
+        </p>
+        <ul>
+          <li>Shift records (dates, shift types, wall-clock start/end times, manual overtime hours, and optional notes).</li>
+          <li>Compensation settings (currency, monthly base salary, adjustable base-shift quota, default overtime rate, and custom bonuses).</li>
+          <li>App preferences (selected language, theme category/color, light/dark display mode, haptics, and reminder toggle).</li>
+        </ul>
+        <p>
+          <strong>No Sensitive Patient Data:</strong> ScrubShift is for personal shift and
+          schedule tracking only. Do <strong>not</strong> enter patient names, medical record
+          numbers, or any identifiable protected health information (PHI) in shift notes.
+        </p>
+
+        <h2>2. Device Permissions &amp; Local Time</h2>
+        <p>
+          ScrubShift requests only minimal permissions needed for features you choose to use:
+        </p>
+        <ul>
+          <li><strong>Notifications (optional):</strong> Used solely to schedule shift reminders locally on your device using your phone's local clock and timezone.</li>
+          <li><strong>Language &amp; Timezone:</strong> Read from your device settings solely to display English, Thai, or Japanese and keep calendar dates and shift times aligned with your phone's local time.</li>
+        </ul>
+        <p>
+          ScrubShift does not request access to your camera, microphone, contacts, or precise
+          GPS location.
+        </p>
+
+        <h2>3. Advertising (Free Tier — Google AdMob)</h2>
+        <p>
+          The free version of ScrubShift displays non-intrusive banner ads and optional
+          rewarded video ads served by <strong>Google AdMob</strong> (Google LLC). To serve
+          and measure ads and prevent fraud, AdMob may collect or process limited device and
+          usage information, such as:
+        </p>
+        <ul>
+          <li>Advertising identifiers (e.g., Apple IDFA where authorized, or Google Advertising ID).</li>
+          <li>IP address (which may be used to estimate general country/region), device model, and OS version.</li>
+          <li>Ad interaction events (impressions, clicks, and rewarded ad completion).</li>
+        </ul>
+        <p>
+          On <strong>iOS</strong>, we request your permission via Apple's App Tracking
+          Transparency (ATT) prompt before using your advertising identifier for personalized
+          tracking. In the <strong>EEA, UK, and applicable regions</strong>, consent choices
+          are presented through Google's User Messaging Platform (UMP). You can also manage
+          ad tracking anytime in your device settings.
+        </p>
+        <p>
+          Upgrading to <strong>ScrubShift Lifetime Pro ($2.99 one-time)</strong> immediately
+          disables all banner and rewarded ads. For more details on how Google processes data,
+          see
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+        </p>
+
+        <h2>4. In-App Purchases (Apple, Google &amp; RevenueCat)</h2>
+        <p>
+          The optional one-time <strong>Lifetime Pro unlock ($2.99 USD, auto-localized)</strong>
+          is processed exclusively by the <strong>Apple App Store</strong> or
+          <strong>Google Play Store</strong>. We never receive or store your credit card or
+          banking information.
+        </p>
+        <p>
+          Purchase verification and cross-device entitlement status (<code>isPro</code>) may
+          be managed through <strong>RevenueCat</strong>, which receives anonymous app user
+          identifiers and store transaction receipts strictly to unlock and restore your
+          purchase. See
+          <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat's Privacy Policy</a>.
+        </p>
+
+        <h2>5. Optional Cloud Sync (Pro Users Only — Firebase)</h2>
+        <p>
+          If you purchase Lifetime Pro and voluntarily opt in to <strong>Cloud Sync</strong>
+          (when enabled in a release build), authentication is handled via
+          <strong>Sign in with Apple</strong> or <strong>Sign in with Google</strong>, and
+          your shift records and settings are stored in a private, user-scoped
+          <strong>Google Firebase / Cloud Firestore</strong> database accessible only to your
+          authenticated account.
+        </p>
+        <p>
+          If you do not sign in to Cloud Sync, no shift records leave your device unless you
+          manually export a CSV, PDF, or JSON backup file.
+        </p>
+
+        <h2>6. JSON, CSV &amp; PDF Exports</h2>
+        <p>
+          Exported backup JSON, CSV timesheets, and PDF payslips are generated locally on your
+          device and handed to your operating system's standard download or share sheet. You
+          control where those files are saved or shared.
+        </p>
+
+        <h2 id="account-deletion">7. Data Retention &amp; Account Deletion</h2>
+        <ul>
+          <li>
+            <strong>Local Device Data:</strong> Retained on your device until you edit/delete
+            entries inside the app, clear app storage in your OS settings, or uninstall
+            ScrubShift.
+          </li>
+          <li>
+            <strong>Optional Cloud Sync Account &amp; Data:</strong> If you signed in to Cloud
+            Sync, you can permanently delete your cloud account and all synced shift/settings
+            data directly inside the app via
+            <strong>Settings → Delete Account &amp; Cloud Data</strong>.
+          </li>
+          <li>
+            <strong>Email Deletion Request:</strong> If you cannot access the app or would
+            like confirmation of deletion, email
+            <a href="mailto:nati.nawa@hotmail.com">nati.nawa@hotmail.com</a> with the subject
+            line <strong>&ldquo;ScrubShift Account Deletion Request&rdquo;</strong> from the
+            email associated with your account. We will permanently delete your cloud data
+            within 30 days (note: store purchase receipts held by Apple/Google are managed
+            separately by those platforms).
+          </li>
+        </ul>
+
+        <h2>8. Data Security</h2>
+        <p>
+          Local data benefits from your device's operating-system sandboxing and encryption.
+          When optional Cloud Sync or third-party SDK requests occur, data is transmitted over
+          encrypted HTTPS/TLS connections and protected by owner-only access rules.
+        </p>
+
+        <h2>9. Children's Privacy</h2>
+        <p>
+          ScrubShift is intended for adult healthcare and shift-working professionals and is
+          not directed at children under 13 (or the equivalent minimum age in your
+          jurisdiction). We do not knowingly collect personal information from children.
+        </p>
+
+        <h2>10. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy as features evolve. Material changes will be
+          reflected by updating the <strong>Last Updated</strong> date at the top of this page.
+        </p>
+
+        <h2>11. Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or your data, contact us at:
+          <br />
+          <strong>Email:</strong>
+          <a href="mailto:nati.nawa@hotmail.com">nati.nawa@hotmail.com</a>
+        </p>
+      </main>
+
+      <footer class="site-footer">
+        <span>&copy; 2026 ScrubShift</span>
+        <span><a href="index.html">Support</a> · <a href="terms.html">Terms of Use</a></span>
+      </footer>
+    </div>
+  </body>
+</html>
